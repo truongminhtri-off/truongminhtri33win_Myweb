@@ -1,0 +1,6 @@
+# .gitignore
+/config/database.local.php
+/uploads/*
+!/uploads/.gitkeep
+.vscode/
+.DS_Store
