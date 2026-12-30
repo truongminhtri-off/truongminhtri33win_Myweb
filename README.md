@@ -1,3 +1,10 @@
-# MyShop - Lab 06 PHP & MySQL (MVC + PDO)
+# MyShop - Lab 06
+PHP, PDO, MVC.
 
-Website bán hàng tổ chức theo mô hình MVC, phân chia khu vực Admin và Client, sử dụng PDO kết nối MySQL.
+## Cài đặt
+1. Chép thư mục vào C:\xampp\htdocs
+2. Bật Apache, MySQL
+3. phpMyAdmin > Import `database/myshop.sql`
+4. Mở http://localhost/truongminhtri33win_Myweb/admin/
+
+Tài khoản mẫu: admin, staff, customer (mật khẩu 123456).

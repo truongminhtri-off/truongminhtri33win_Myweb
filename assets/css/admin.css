@@ -1,0 +1,4 @@
+body { background: #f7f9fc; }
+aside .list-group-item { background: transparent; border: 0; padding: 12px 20px; }
+aside .list-group-item:hover, aside .list-group-item.active { background: #0d6efd; color: #fff; }
+main table { background: #fff; vertical-align: middle; }

@@ -1,3 +1,3 @@
 <?php
-echo "<h1>MyShop - Website bán thiết bị công nghệ</h1>";
-echo '<p><a href="admin/">Vào trang quản trị (Admin)</a></p>';
+echo "<h1>MyShop - Cửa hàng phụ kiện máy tính</h1>";
+echo '<a href="admin/">Vào trang quản trị</a>';
