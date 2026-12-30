@@ -1,4 +1,16 @@
-body { background: #f7f9fc; }
+:root {
+    --mau-chinh: #6f42c1;   /* màu chính */
+    --mau-dam: #3d2366;     /* màu thanh trên */
+    --mau-nen: #f7f4fc;     /* màu nền */
+}
+body { background: var(--mau-nen); }
+header.navbar { background: var(--mau-dam) !important; }
+
 aside .list-group-item { background: transparent; border: 0; padding: 12px 20px; }
-aside .list-group-item:hover, aside .list-group-item.active { background: #0d6efd; color: #fff; }
+aside .list-group-item:hover { background: #d1e7dd; }
+aside .list-group-item.active { background: var(--mau-chinh); color: #fff; }
+
+.btn-primary { background: var(--mau-chinh); border-color: var(--mau-chinh); }
+.btn-primary:hover { background: var(--mau-dam); border-color: var(--mau-dam); }
+
 main table { background: #fff; vertical-align: middle; }
